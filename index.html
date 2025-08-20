@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تنسيق وتغليف الهدايا - خدمات فاخرة ومميزة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        :root {
+            --primary-color: #e91e63;
+            --secondary-color: #ff6b9d;
+            --accent-color: #ffd700;
+            --text-dark: #2c3e50;
+            --text-light: #6b7280;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 50%, #f3e8ff 100%);
+        }
+
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+            
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+    padding: 120px 0 80px;
+    background: url("backgroundh.jpg") no-repeat bottom center;
+    background-size: cover;
+    position: relative;
+    height: 500px;
+    
+}
+
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #e91e63, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 0 20px rgba(233, 30, 99, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(233, 30, 99, 0.6);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-icon {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--accent-color);
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #e91e63, #ff6b9d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon {
+            background: rgba(233, 30, 99, 0.1);
+            color: var(--primary-color);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .service-card p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .price-badge {
+            background: var(--secondary-color);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            color: white;
+            padding: 2rem 1.5rem 1.5rem;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Contact */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item i {
+            color: var(--primary-color);
+            width: 20px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Footer */
+        .footer {
+            
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        .footer-logo i {
+            color: var(--primary-color);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+        }
+
+        /* Background colors for sections */
+        .bg-white {
+            background: white;
+        }
+
+        .bg-gray {
+            background: #f9fafb;
+        }
+        .logop {
+            width: 80px;
+        }
+        .anf1 {
+            width: 100%;
+            margin-top: -10px;
+        }
+        .anf2 {
+            width: 100%;
+            
+        }
+        .phead {
+            width: 60%;
+        }
+        .img1 {
+            width: 100%;
+        }
+        .logo2 {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+        }
+        .dili {
+            color: var(--white);
+            background-color: var(--secondary-color);
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+            font-weight: bolder;
+            width: 90%;
+            margin-right: 19px;
+            margin-top: 10px;
+        }
+        .msfooter {
+            width: 50px;
+        }
+        
+        a {
+            text-decoration: none;
+        }
+        .pfooter {
+            height: 70px;
+            width: 90%;
+            margin-right: 4%;
+            background-color: white;
+            border-radius: 10px;
+        }
+        .h3{
+            color: var(--primary-color);
+            margin-top: 20px;
+        }
+        hr {
+            color: #e91e63;
+        }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        .tbutton {
+            width: 130px;
+            height: 40px;
+            margin-right: 130px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: white;
+            background-color: var(--secondary-color);
+            border-radius: 10px;
+        }
+        .dbutton{
+            height: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <img class="img1" src="body2.jpg" alt="">
+    </div>
+    <div class="dbutton">
+        <a href="#contact"><button class="tbutton">تواصل معنا</button></a>
+    </div>
+    <!-- Services Section -->
+    <section id="services" class="section bg-white">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="font-playfair">خدماتنا المميزة</h2>
+                
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img class="logo2" src="logo.jpg" alt="">
+                    </div>
+                    <h3 class="font-playfair">تنسيق الهدايا</h3>
+                    <p>تنسيق هدايا مميزة ومبتكرة لجميع المناسبات الخاصة</p>
+                    <span class="price-badge">من 50 ريال</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img class="logo2" src="logo.jpg" alt="">
+                    </div>
+                    <h3 class="font-playfair">تغليف فاخر</h3>
+                    <p>تغليف أنيق وراقي باستخدام أجود المواد والتصاميم</p>
+                    <span class="price-badge">من 30 ريال</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img class="logo2" src="logo.jpg" alt=""></i>
+                    </div>
+                    <h3 class="font-playfair">باقات مناسبات</h3>
+                    <p>باقات مخصصة للأعراس، التخرج، والمناسبات الخاصة</p>
+                    <span class="price-badge">من 100 ريال</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <img class="logo2" src="logo.jpg" alt="">
+                    </div>
+                    <h3 class="font-playfair">استشارات تنسيق</h3>
+                    <p>استشارات مهنية لاختيار أفضل الهدايا والتنسيقات</p>
+                    <span class="price-badge">من 25 ريال</span>
+                </div>
+            </div>
+        </div>
+        <div class="dili" >
+            <i class="fas fa-truck"></i>
+            يوجد  خدمة توصيل و زاجل
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section bg-gray">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="font-playfair">معرض أعمالنا</h2>
+                <p>استمتع بمشاهدة مجموعة من أفضل أعمالنا في تنسيق وتغليف الهدايا</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="pro1.jpg" alt="هدايا نسائية راقية">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">هدايا نسائية راقية.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro3.jpg" alt="تنسيق مبلغ مالي مع أزهار">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">تنسيق مهر  مع أزهار.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro4.jpg" alt="التخرج للمناسبات">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">هدايا تخرج.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro2.jpg" alt="تغليف أنيق وراقي">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">تنسيق باقة انيقة جربيرا.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro5.jpg" alt="تغليف مع باقة زهور">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">هدايا نسائية.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro6.jpg" alt="تنسيق مبلغ مالي مع أزهار">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">    الباقة الجميلة الملفتة.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro7.jpg" alt="ورد و مبلغ مالي">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">ورد و مبلغ مالي.. </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="pro8.jpg" alt=" تنسيق ورد">
+                    <div class="gallery-overlay">
+                        <h3 class="font-playfair">تنسيق ورد.. </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-gray">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="font-playfair">تواصل معنا</h2>
+                <p>نحن هنا لمساعدتك في تحويل هداياك إلى تحف فنية مميزة</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="font-playfair">معلومات التواصل</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0547016529</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>amoooooolh159159159@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>مكة,الحمراء</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <a href=" https://groupmsbusiness.github.io/ms/">
+            <div class="pfooter">
+                <hr>
+                <h3 class="h3">مجموعة MS للتصميم المواقع و برمجة</h3>
+            </div>
+        </a>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav-link, .btn[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(navLink => {
+                        navLink.classList.remove('active');
+                    });
+                    
+                    if (this.classList.contains('nav-link')) {
+                        this.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Update active nav link on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+                
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('شكرًا لك! تم إرسال رسالتك بنجاح. سنتواصل معك قريبًا.');
+            this.reset();
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
